@@ -27,7 +27,7 @@ containers, shops, doors, blips, zones, voice lines and phone apps), so it sets 
 WHIP server without glue code.
 
 > [!NOTE]
-> Checked with WHIP's scanner against whip_core 1.6.1, and its automatic test harness passes. It has not been tested thoroughly on a live server yet: please report what you find.
+> Checked with WHIP's scanner against whip_core 1.6.2, and its automatic test harness passes. It has not been tested thoroughly on a live server yet: please report what you find.
 
 <img src="docs/img/mdt-person.webp" width="820" alt="The MDT on the unfolded phone: a person's record">
 

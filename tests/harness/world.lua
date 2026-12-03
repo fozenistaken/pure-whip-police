@@ -84,10 +84,10 @@ local function run(sql, noUse)
     local rows = {}
     for i = 2, #lines do
         local row, n = {}, 0
-        for v in (lines[i] .. '\t'):gmatch('([^\t]*)\t') do
+        for cell in (lines[i] .. '\t'):gmatch('([^\t]*)\t') do
             n = n + 1
-            if v ~= 'NULL' then
-                v = v:gsub('\\(.)', UNESCAPE)
+            if cell ~= 'NULL' then
+                local v = cell:gsub('\\(.)', UNESCAPE)
                 row[cols[n]] = (v:match('^%-?%d+%.?%d*$') and tonumber(v)) or v
             end
         end

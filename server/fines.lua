@@ -168,8 +168,8 @@ function Fines.nearby(src, people, cars)
     local me = GetEntityCoords(GetPlayerPed(src))
     local out = { people = {}, cars = {} }
     local ids = {}
-    for _, target in ipairs(type(people) == 'table' and people or {}) do
-        target = tonumber(target)
+    for _, given in ipairs(type(people) == 'table' and people or {}) do
+        local target = tonumber(given)
         local ped = target and target ~= src and GetPlayerPed(target)
         local charId = ped and ped ~= 0 and Whip.core:GetCharId(target)
         if charId and within(me, GetEntityCoords(ped), C.personMetres) and #out.people < 8 then
