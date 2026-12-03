@@ -1,16 +1,33 @@
-# pure-whip-police
+<p align="center">
+  <a href="https://purefx.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/brand/purefx-whip-dark.svg">
+      <img alt="PureFX, works with WHIP" src="docs/brand/purefx-whip-light.svg" width="420">
+    </picture>
+  </a>
+</p>
+
+<h3 align="center">pure-whip-police</h3>
+<p align="center"><b>A complete police job for WHIP: duty, arrests, records, a prison and an MDT on the phone.</b></p>
+
+<p align="center">
+  <a href="https://github.com/fozenistaken/pure-whip-police/releases/latest"><img alt="Download" src="https://img.shields.io/badge/Download-latest-ff7aa8?style=for-the-badge&labelColor=0a0a0b"></a>
+  <a href="https://discord.purefx.dev"><img alt="Discord: help and updates" src="https://img.shields.io/badge/Discord-help-ff7aa8?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a0a0b"></a>
+  <a href="https://purefx.dev"><img alt="More scripts: purefx.dev" src="https://img.shields.io/badge/More_scripts-purefx.dev-ff7aa8?style=for-the-badge&labelColor=0a0a0b"></a>
+</p>
+
+<p align="center"><sub>Free · CC BY-NC-SA 4.0<br>Not affiliated with <a href="https://whipfx.net">WHIP</a> or WHIPFX; not official.</sub></p>
 
 > Works on **FiveM Legacy** and **GTA V Enhanced**: each release has a download for each. A git clone is the Legacy
 > build; on Enhanced use `pure-whip-police-enhanced.zip`.
-
-**A complete police job for [WHIP](https://whipfx.net), by [PureFX](https://purefx.dev).**
 
 Departments, duty, gear, arrests, records, tickets, impound, a prison, dispatch, a department radio, K9, CCTV, forensics
 and an MDT that lives on the whip_phone. Each part is built on WHIP's own systems (jobs and duty, permissions, points,
 containers, shops, doors, blips, zones, voice lines and phone apps), so it sets up in game and talks to the rest of a
 WHIP server without glue code.
 
-More from PureFX at **[purefx.dev](https://purefx.dev)**.
+> [!NOTE]
+> Checked with WHIP's scanner against whip_core 1.6.1, and its automatic test harness passes. It has not been tested thoroughly on a live server yet: please report what you find.
 
 <img src="docs/img/mdt-person.webp" width="820" alt="The MDT on the unfolded phone: a person's record">
 
@@ -315,4 +332,11 @@ the radar and plate reads, K9 commands, clamps on cars, the camera viewer and bo
 
 ## Licence
 
-GPL-3.0, see [LICENSE](LICENSE). Copyright 2026 [PureFX](https://purefx.dev).
+CC BY-NC-SA 4.0 ([LICENSE.md](LICENSE.md)): keep the credit, share changes under the same licence, and do not sell it. Releases up to and including v0.2.3 were GPL-3.0 and stay so. Copyright 2026 [PureFX](https://purefx.dev). The PureFX name and logo are not covered by it.
+
+---
+
+<p align="center">
+  <sub>Free, by <a href="https://purefx.dev">PureFX</a>. Made by fozen. More scripts at <a href="https://purefx.dev">purefx.dev</a> · help at <a href="https://discord.purefx.dev">discord.purefx.dev</a></sub><br>
+  <sub>PureFX is not affiliated with, approved, sponsored or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA V are their trademarks.</sub>
+</p>
