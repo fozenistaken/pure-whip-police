@@ -293,27 +293,6 @@ Every export returns a result, or `false, why`.
 - `plateSeen`, `plateHit`, `speedTicket`
 - `finesPaid`, `impounded`, `unclamped`, `escaped`, `academy`
 
-## Tests
-
-`tests/run.lua` runs the plain-Lua unit tests of `shared/` with any Lua 5.4: `lua tests/run.lua .`
-
-`tests/harness/run.lua` runs the server code of this resource and pure-whip-courts against a simulated WHIP and FiveM
-(every export the code calls, events, threads on a virtual clock, inventories, cars) with real SQL on a throwaway
-MariaDB database (`pwp_harness`, dropped at the end). It walks every flow: casings and evidence, plate reader and speed
-cameras, booking and pleas, bail, hearings, deals and rulings, clamps and impound, K9, boards, the academy, escapes,
-CCTV and body cams. Run it from the folder holding both resources:
-
-    set PWP_HARNESS_DB=-uroot -p<password> -P3307 -h127.0.0.1
-    lua pure-whip-police/tests/harness/run.lua <path to pure-whip-police> <path to pure-whip-courts>
-
-Any WHIP call the simulation does not know is reported as missing, so a misspelt export fails the run. A full run takes about 7 minutes (every query starts a `mysql` client); set `PWP_TRACE=1` to print each scenario as it starts.
-
-`tests/harness/client.lua` runs the client code the same way, with the natives and the WHIP client exports simulated:
-the radar and plate reads, K9 commands, clamps on cars, the camera viewer and body cams, impact and injury reports.
-`Wait(0)` is one 16 ms frame, as in game, so per-frame loops advance the clock.
-
-    lua pure-whip-police/tests/harness/client.lua <path to pure-whip-police>
-
 ## Credits
 
 - **Made by [PureFX](https://purefx.dev).** More scripts and updates at **[purefx.dev](https://purefx.dev)**.
